@@ -381,9 +381,7 @@ h2 {
         gap: 10px;
     }
 
-    .header__page-active {
-        
-    }
+   
 
     .header__page-active::before {
         font-size: 32px;
@@ -517,9 +515,7 @@ h2 {
         display: none;
     }
 
-    .nav__menu {
-        /* padding-left: 20px; */
-    }
+   
 
 }
 
@@ -694,6 +690,7 @@ h2 {
     font-weight: bold;
     color: var(--grey-text);
     cursor: pointer;
+
     transition: color 0.3s ease;
     display: inline-block;
     white-space: nowrap;
@@ -939,9 +936,7 @@ h2 {
     }
 }
 
-.teams{
-    
-}
+
     
     
     /* teams------- */
@@ -982,9 +977,7 @@ h2 {
     object-fit: cover;
 }
 
-.teams__textbox {
 
-}
 
 @media screen and (min-width: 768px) {
     .teams__textbox {
